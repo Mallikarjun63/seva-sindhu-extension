@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seva Sindhu Filler</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f1f5f9;
+            --card-bg: #ffffff;
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #cbd5e1;
+            --focus-ring: rgba(37, 99, 235, 0.25);
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            width: 460px;
+            margin: 0;
+            padding: 0;
+            background: var(--bg-color);
+            color: var(--text-main);
+            overflow-x: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e40af, #3b82f6);
+            color: white;
+            padding: 16px 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header p {
+            margin: 4px 0 0 0;
+            font-size: 11px;
+            opacity: 0.8;
+            font-weight: 500;
+        }
+
+        .container {
+            padding: 16px 20px 24px;
+            height: 480px;
+            overflow-y: auto;
+        }
+
+        /* Scrollbar Styling */
+        .container::-webkit-scrollbar { width: 6px; }
+        .container::-webkit-scrollbar-track { background: transparent; }
+        .container::-webkit-scrollbar-thumb { background-color: #cbd5e1; border-radius: 10px; }
+
+        .section-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 16px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+
+        .section-header {
+            font-size: 14px;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 8px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .form-group {
+            margin-bottom: 14px;
+        }
+
+        label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-muted);
+            margin-bottom: 6px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+        }
+
+        input[type="text"], 
+        input[type="date"], 
+        select, 
+        textarea {
+            width: 100%;
+            padding: 9px 12px;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font-family: 'Inter', sans-serif;
+            font-size: 13px;
+            color: var(--text-main);
+            background-color: #f8fafc;
+            box-sizing: border-box;
+            transition: all 0.2s ease;
+        }
+
+        input[type="text"]:focus, 
+        select:focus, 
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px var(--focus-ring);
+        }
+
+        select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 12px center;
+            background-size: 14px;
+            padding-right: 32px;
+        }
+
+        .radio-pills {
+            display: flex;
+            background: #f1f5f9;
+            border-radius: 8px;
+            padding: 4px;
+            gap: 4px; border: 1px solid var(--border);
+        }
+
+        .radio-pills label {
+            flex: 1;
+            margin: 0;
+            text-align: center;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--text-muted);
+            padding: 6px 0;
+            border-radius: 6px;
+            cursor: pointer;
+            text-transform: none;
+            transition: all 0.2s;
+        }
+
+        .radio-pills input[type="radio"] {
+            display: none;
+        }
+
+        .radio-pills input[type="radio"]:checked + label {
+            background: white;
+            color: var(--primary);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .floating-footer {
+            position: sticky;
+            bottom: 0;
+            background: white;
+            padding: 16px 20px;
+            box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+            border-top: 1px solid #e2e8f0;
+            z-index: 10;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.2s;
+            box-shadow: 0 4px 6px -1px var(--focus-ring);
+        }
+
+        button:hover {
+            background: var(--primary-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 10px -1px var(--focus-ring);
+        }
+
+        button:active {
+            transform: translateY(1px);
+            box-shadow: none;
+        }
+
+        #status {
+            font-size: 13px;
+            color: #16a34a;
+            margin-top: 12px;
+            display: none;
+            text-align: center;
+            font-weight: 600;
+            background: #f0fdf4;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #bbf7d0;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <h2>✨ Seva Sindhu Pro</h2>
+        <p>Bypass the clunky portal. Fill applications in seconds.</p>
+    </div>
+    
+    <div class="container">
+        <!-- Application Setup -->
+        <div class="section-card">
+            <div class="section-header">📑 Form Configuration</div>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Allottee Type</label>
+                    <select id="7334">
+                        <option value="">Choose...</option>
+                        <option value="1">Citizen</option>
+                        <option value="2">Organization</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Filing Status</label>
+                    <select id="7571">
+                        <option value="">Choose...</option>
+                        <option value="1">Single Allottee</option>
+                        <option value="2">Joint Allottee</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="grid-2" style="margin-bottom: -14px;">
+                <div class="form-group">
+                    <label>Allotment Type</label>
+                    <select id="7313">
+                        <option value="">Choose...</option>
+                        <option value="1">Flat</option>
+                        <option value="2">Villa</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Apartment Site</label>
+                    <select id="131639">
+                        <option value="">Choose Area...</option>
+                        <option value="2">ALUR (Citizen)</option>
+                        <option value="3">ALUR (Govt)</option>
+                        <option value="4">KOMMAGHATTA</option>
+                        <option value="5">DODDABANAHALLI</option>
+                        <option value="6">VALGERAHALLI</option>
+                        <option value="7">MALAGALA</option>
+                        <option value="8">GUNJUR</option>
+                        <option value="9">THIPPASANDRA</option>
+                        <option value="10">HALAGE VADERAHALLI</option>
+                        <option value="11">NAGARABHAVI</option>
+                        <option value="12">KONDASPURA PHASE-2</option>
+                        <option value="13">Puneeth Rajkumar Pride</option>
+                        <option value="14">KOTHANUR</option>
+                        <option value="15">KANIMINIKE</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal Details -->
+        <div class="section-card">
+            <div class="section-header">👤 Personal Details</div>
+            
+            <div class="form-group">
+                <label>Legal Allottee Name</label>
+                <input type="text" id="7329" placeholder="e.g. John Doe">
+            </div>
+            
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="text" id="7325" placeholder="DD/MM/YYYY">
+                </div>
+                <div class="form-group">
+                    <label>Gender Assign</label>
+                    <div class="radio-pills">
+                        <input type="radio" id="gM" name="7332" value="1" checked>
+                        <label for="gM">Male</label>
+                        
+                        <input type="radio" id="gF" name="7332" value="2">
+                        <label for="gF">Female</label>
+                        
+                        <input type="radio" id="gT" name="7332" value="3">
+                        <label for="gT">Trans</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Name (Per Lease Deed)</label>
+                <input type="text" id="146818" placeholder="Exact name on document">
+            </div>
+            
+            <div class="grid-2" style="margin-bottom: -14px;">
+                <div class="form-group">
+                    <label>Relation Type</label>
+                    <select id="137210">
+                        <option value="">Select...</option>
+                        <option value="1">Son</option>
+                        <option value="2">Daughter</option>
+                        <option value="3">Wife</option>
+                        <option value="4">Husband</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Relative's Name</label>
+                    <input type="text" id="135108" placeholder="Their legal name">
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Data -->
+        <div class="section-card">
+            <div class="section-header">📞 Contact Mapping</div>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="text" id="7326" placeholder="10 Digits">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="text" id="7327" placeholder="client@email.com">
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label>Complete Address</label>
+                <textarea id="7323" rows="2" placeholder="House no, street, city..."></textarea>
+            </div>
+            
+            <div class="form-group" style="margin-bottom: 0;">
+                <label>Postal Pin Code</label>
+                <input type="text" id="7328" placeholder="e.g. 560001">
+            </div>
+        </div>
+
+        <!-- Property Specifics -->
+        <div class="section-card" style="margin-bottom: 0;">
+            <div class="section-header">🏢 Asset Specifications</div>
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Flat Config</label>
+                    <select id="7342">
+                        <option value="">Select...</option>
+                        <option value="1">1 BHK</option>
+                        <option value="2">2 BHK</option>
+                        <option value="3">3 BHK</option>
+                        <option value="4">4 BHK</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Area Size Unit</label>
+                    <div class="radio-pills">
+                        <input type="radio" id="uSqM" name="12360" value="1" checked>
+                        <label for="uSqM">Sq Mtr</label>
+                        
+                        <input type="radio" id="uSqF" name="12360" value="2">
+                        <label for="uSqF">Sq Ft</label>
+                        
+                        <input type="radio" id="uSqY" name="12360" value="3">
+                        <label for="uSqY">Sq Yds</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Phase Code</label>
+                    <input type="text" id="7321" placeholder="Phase">
+                </div>
+                <div class="form-group">
+                    <label>Block Code</label>
+                    <input type="text" id="28386" placeholder="Block">
+                </div>
+            </div>
+            
+            <div class="grid-2">
+                <div class="form-group">
+                    <label>Flat Unit No</label>
+                    <input type="text" id="7319" placeholder="Flat No">
+                </div>
+                <div class="form-group">
+                    <label>Floor Level</label>
+                    <input type="text" id="7311" placeholder="Floor No">
+                </div>
+            </div>
+            
+            <div class="form-group" style="margin-bottom: 0;">
+                <label>Total Mathematical Area</label>
+                <input type="text" id="7312" placeholder="e.g. 1200.5">
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating action button area -->
+    <div class="floating-footer">
+        <button id="fillBtn">🚀 Inject Application Data</button>
+        <div id="status">✓ System Successfully Populated!</div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

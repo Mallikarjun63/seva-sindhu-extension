@@ -1,0 +1,9 @@
+form_id,form_name,id,name,class,tag,input_type,placeholder,value,required,readonly,disabled,pattern,maxlength,label,rows,text
+form_0,,,custname,,input,text,,,False,False,False,,,Customer name:,,
+form_0,,,custtel,,input,tel,,,False,False,False,,,Telephone:,,
+form_0,,,custemail,,input,email,,,False,False,False,,,E-mail address:,,
+form_0,,,size,,input,radio,,small,False,False,False,,,Small,,
+form_0,,,topping,,input,checkbox,,bacon,False,False,False,,,Bacon,,
+form_0,,,delivery,,input,time,,,False,False,False,,,Preferred delivery time:,,
+form_0,,,comments,,textarea,,,,False,,False,,,Delivery instructions:,,
+form_0,,,,,button,submit,,,,,,,,,,Submit order

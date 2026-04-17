@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Seva Sindhu Auto-Filler",
+  "version": "1.0",
+  "description": "Instantly autofills the Possession Certificate Form on Seva Sindhu seamlessly.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://sevasindhuservices.karnataka.gov.in/*", "*://*.karnataka.gov.in/*"],
+      "all_frames": true,
+      "js": ["content.js"]
+    }
+  ]
+}

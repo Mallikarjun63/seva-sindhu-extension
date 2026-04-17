@@ -1,0 +1,83 @@
+124095_1 | Yes
+124095_2 | No
+7331 | Photo/ಭಾವ ಚಿತ್ರ (max 500kb, png/jpg/jpeg)*
+7329 | Allottee Name/ಹಂಚಿಕೆದಾರರ ಹೆಸರು*
+7325 | Date of Birth/ಜನ್ಮ ದಿನಾಂಕ*
+7332_1 | Male/ಪುರುಷ
+7332_2 | Female/ಸ್ತ್ರೀ
+7332_3 | Trans Gender/ತೃತೀಯ ಲಿಂಗ
+146818 | Name As per Lease Cum Sale Deed*
+7330 | Name of Father/Mother/Wife/Husband as per Lease Cum Sale Deed
+135108 | Name of Father/Mother/Wife/Husband as per Lease Cum Sale Deed*
+102452 | Hidden address
+124086 | FDB Gender
+124076 | FDB Allottee Name
+124085 | FDB Father Name
+124077 | FDB Date Of Birth
+124078 | FDB Allottee Permanent Address
+124087 | Untitled
+124079 | FDB Allottee Photo
+124388 | Application submission mode
+124416_1 | Yes
+124416_2 | No
+7531 | Allottee Name1/ಹಂಚಿಕೆದಾರರ ಹೆಸರು*
+7533 | Photo1/ಭಾವ ಚಿತ್ರ (max 500kb, png/jpg/jpeg)*
+7532_1 | Male/ಪುರುಷ
+7532_2 | Female/ಸ್ತ್ರೀ
+7532_3 | Trans Gender/ತೃತೀಯ ಲಿಂಗ
+7565 | Date of Birth1/ಜನ್ಮ ದಿನಾಂಕ*
+7561 | Father/Mother/Husband/Wife Name1/ತಂದೆ/ತಾಯಿ/ಪತಿ/ಪತ್ನಿ ಹೆಸರು*
+7562 | Allottee Name2/ಹಂಚಿಕೆದಾರರ ಹೆಸರು*
+7567 | Photo2/ಭಾವ ಚಿತ್ರ (max 500kb, png/jpg/jpeg)*
+7563_1 | Male/ಪುರುಷ
+7563_2 | Female/ಸ್ತ್ರೀ
+7563_3 | Trans Gender/ತೃತೀಯ ಲಿಂಗ
+7568 | Date of Birth2/ಜನ್ಮ ದಿನಾಂಕ*
+7564 | Father/Mother/Husband/Wife Name2/ತಂದೆ/ತಾಯಿ/ಪತಿ/ಪತ್ನಿ ಹೆಸರು*
+7335 | Organization Name/ಸಂಸ್ಥೆಯ  ಹೆಸರು*
+7336 | President Name/ಅಧ್ಯಕ್ಷರ  ಹೆಸರು*
+7340 | President's Photo/ಅಧ್ಯಕ್ಷರ ಭಾವಚಿತ್ರ (max 500kb, png/jpg/jpeg)*
+7337 | Secretary Name/ಕಾರ್ಯದರ್ಶಿ ಹೆಸರು*
+7341 | Secretary's Photo/ಕಾರ್ಯದರ್ಶಿ ಭಾವಚಿತ್ರ (max 500kb, png/jpg/jpeg)*
+7326 | Mobile Number/ಮೊಬೈಲ್ ಸಂಖ್ಯೆ*
+7328 | Pin Code/ಪಿನ್ ಕೋಡ್*
+7327 | E-Mail/ಇ-ಮೇಲ್ ವಿಳಾಸ
+125519 | FDB AllotteeAddress
+7321 | Apartment Phase/ಅಪಾರ್ಟ್ಮೆಂಟ್ ಫೇಸ್*
+28386 | Apartment Block/ಅಪಾರ್ಟ್ಮೆಂಟ್ ಬ್ಲಾಕ್*
+7319 | Flat No/ಫ್ಲಾಟ್ ಸಂಖ್ಯೆ*
+7311 | Floor No/ಮಹಡಿ ಸಂಖ್ಯೆ*
+12360_1 | Sq. Mtrs/ಚ. ಮೀ.ಗಳಲ್ಲಿ
+12360_2 | Sq.ft/ಚ. ಅಡಿಗಳಲ್ಲಿ
+12360_3 | Sq. Yards / ಚದರ ಗಜಗಳು
+7312 | Flat Area in (Sq.Mtrs/Sq.ft/Sq.Yards)/ಫ್ಲ್ಯಾಟ್ ವಿಸ್ತೀರ್ಣ(ಚ. ಮೀ.ಗಳಲ್ಲಿ/ಚ. ಅಡಿಗಳಲ್ಲಿ/ಚದರ ಗಜಗಳು)*
+7318 | Apartment Name/ಅಪಾರ್ಟ್ಮೆಂಟ್ ಹೆಸರುold*
+applLoc | Apply to the Office*
+captchaAnswer | 
+7334 | Allottee Type/ಹಂಚಿಕೆದಾರರ ವಿಧ*
+7324 | Relationship/ಸಂಬಂಧold*
+7571 | No of Joint Allottee/ಜಂಟಿ ಹಂಚಿಕೆದಾರರ ಸಂಖ್ಯೆ
+137210 | Relationship as per Lease Cum Sale Deed*
+7566 | Relationship1/ಸಂಬಂಧ*
+7569 | Relationship2/ಸಂಬಂಧ*
+7313 | Allotment Type/ಹಂಚಿಕೆ ಮಾದರಿ*
+131639 | Apartment Name/ಅಪಾರ್ಟ್ಮೆಂಟ್ ಹೆಸರು*
+7342 | Flat Type/ಫ್ಲ್ಯಾಟ್ ವಿಧ*
+appLocMultipleRoute | 
+locationType | 
+LDLListID | 
+1 | 
+307 | 
+originalListID | 
+tpListID | 
+cbListID | 
+nacListID | 
+mcListID | 
+mListID | 
+zpListID | 
+ipListID | 
+gpListID | 
+ldListID | 
+7323 | Allottee/Organization Address/ಹಂಚಿಕೆದಾರರ/ಸಂಸ್ಥೆಯ ವಿಳಾಸ*
+otpCode | 
+otp | 
